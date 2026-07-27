@@ -1,0 +1,10 @@
+name = "xinghuisama-blog"
+compatibility_date = "2025-07-01"
+
+[vars]
+GEMINI_API_KEY = ""
+OPENAI_API_KEY = ""
+QWEATHER_KEY = ""
+
+[build]
+command = "npx @opennextjs/cloudflare build"
